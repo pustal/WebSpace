@@ -29,7 +29,7 @@ export function demoScan() {
       app('org.sonicwebmania.app', 'SonicWebMania', 9.8, 0.4),
       app('org.stashwebos.app', 'Stash', 3.1, 41.7),
       app('org.webosbrew.hbchannel', 'Homebrew Channel', 6.4, 0.2),
-      app('org.webspace.app', 'WebSpace', 0.2, 0),
+      app('io.github.pustal.webspace', 'WebSpace', 0.2, 0),
       app('com.webos.app.browser', 'Web Browser', 312.0, 0, true),
       app('com.palm.app.settings', 'Settings', 48.5, 0, true),
     ],
@@ -39,7 +39,7 @@ export function demoScan() {
       { mount: '/tmp/usb/sda/sda1', type: 'vfat', totalBytes: 58 * 1024 * MB, usedBytes: 21 * 1024 * MB, freeBytes: 37 * 1024 * MB, usb: true },
     ],
     root: true,
-    ownFolder: '/media/developer/apps/usr/palm/applications/org.webspace.app',
+    ownFolder: '/media/developer/apps/usr/palm/applications/io.github.pustal.webspace',
     note: '',
     when: new Date(),
   }), 400));

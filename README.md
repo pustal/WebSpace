@@ -2,7 +2,7 @@
 
 # WebSpace
 
-**Version 1.0.3** · A small app for LG webOS TVs that lists the installed apps and the storage each one
+**Version 1.1.0** · A small app for LG webOS TVs that lists the installed apps and the storage each one
 uses, so you can see what is filling the TV.
 
 - **Every app with its size:** the app's own install folder, plus the folders elsewhere that carry its
@@ -12,7 +12,7 @@ uses, so you can see what is filling the TV.
 - **Details:** OK on an app lists its folders, their sizes and the storage they are on, and, for apps of
   20 MB or more, their largest files (so you can see what fills them; also in the report).
 - **A text report:** after every scan the list is also saved as `webspace-report.txt` in the app's own
-  folder on the TV (`/media/developer/apps/usr/palm/applications/org.webspace.app/`), to read later, for
+  folder on the TV (`/media/developer/apps/usr/palm/applications/io.github.pustal.webspace/`), to read later, for
   example over SSH.
 - **Made for the remote.**
 
@@ -31,6 +31,10 @@ uses, so you can see what is filling the TV.
 
 Download the `.ipk` from the [releases](https://github.com/pustal/WebSpace/releases) and install it with
 the Homebrew Channel or `ares-install`. Start **WebSpace** on the TV.
+
+### From 1.0.3 or earlier: a new app ID
+
+Since 1.1.0 the app's ID is `io.github.pustal.webspace` (it was `org.webspace.app`), as the webOS Homebrew Channel asks for IDs under a domain the author owns. The TV treats it as a new app, installed next to the old one, and the old app's settings are not carried over: set it up again, then remove the old app.
 
 ## Remote control
 
@@ -64,7 +68,7 @@ contain the app's id (some web apps' browser storage) is not found.
 
 ```sh
 npm install
-npm run package        # out/org.webspace.app_<version>_all.ipk and its Homebrew Channel manifest
+npm run package        # out/io.github.pustal.webspace_<version>_all.ipk and its Homebrew Channel manifest
 npm run tv:deploy      # also installs and starts it on the device "tv" (see ares-setup-device)
 ```
 
